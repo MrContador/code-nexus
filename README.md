@@ -25,7 +25,6 @@ O **Code Nexus Free** é um estúdio de engenharia e codificação autônoma pro
 
 ## 🧠 O Motor Híbrido LLM + NCM 2.0 (Next-Concept Modeling)
 
-- **Créditos**: **Mörlsara**
 - **Fundamentação Teórica**: [Stanford Hazy Research — Next-Concept Modeling (NCM)](https://hazyresearch.stanford.edu/blog/2026-10-12-ncm)
 
 Os agentes convencionais baseados unicamente em modelos de linguagem enfrentam gargalos severos de inferência: alucinação de estado, hesitação deliberativa excessiva, consumo descontrolado de tokens e estagnação em ciclos repetitivos de falha. 
